@@ -198,7 +198,7 @@ nav a{text-decoration:none;opacity:.85;font-weight:500}nav a:hover{opacity:1}
  <div class="wrap">
   <h2><span class="en">Start in three simple steps</span><span class="es">Empieza en tres pasos sencillos</span></h2>
   <ol class="steps">
-   <li><b><span class="en">Free profit check</span><span class="es">Diagnóstico gratis</span></b><span><span class="en">Send us your last week or last month. We show you what you made, what it cost and what you kept per mile, in plain words.</span><span class="es">Envíanos tu última semana o mes. Te mostramos cuánto hiciste, cuánto te costó y cuánto te quedó por milla, en palabras simples.</span></span></li>
+   <li><b><span class="en">Free profit check</span><span class="es">Diagnóstico gratis</span></b><span><span class="en">Tell us your cost per mile and last week's loads. In 15 minutes we show your real rate per mile, your empty miles and where the money went, in plain words.</span><span class="es">Dinos tu costo por milla y las cargas de tu última semana. En 15 minutos te mostramos tu tarifa real por milla, tus millas vacías y a dónde se fue el dinero, en palabras simples.</span></span></li>
    <li><b><span class="en">Quick setup</span><span class="es">Registro rápido</span></b><span><span class="en">We collect your carrier packet, your lanes, your home time and how you want to be contacted.</span><span class="es">Reunimos tu carrier packet, tus rutas, tu tiempo en casa y cómo prefieres que te contactemos.</span></span></li>
    <li><b><span class="en">Roll and grow</span><span class="es">A rodar y crecer</span></b><span><span class="en">We book, negotiate and handle paperwork while you drive, and review your numbers with you every week.</span><span class="es">Reservamos, negociamos y manejamos el papeleo mientras manejas, y revisamos tus números contigo cada semana.</span></span></li>
   </ol>
@@ -294,7 +294,7 @@ input,select,textarea{font:16px Outfit;padding:12px 14px;min-height:48px;border-
    <div class="row">
     <label><span class="en">Equipment</span><span class="es">Equipo</span>
      <select id="eq" name="equipment">
-      <option>Dry van</option><option>Reefer</option><option>Flatbed</option><option>Power only</option><option>Box truck</option><option>Cargo / Sprinter van</option><option>Other</option>
+      <option>Dry van</option><option>Reefer</option><option>Flatbed</option><option>Step deck</option><option>Power only</option><option>Other</option>
      </select></label>
     <label><span class="en">Number of trucks</span><span class="es">Número de camiones</span><input id="tr" name="trucks" type="number" min="1" value="1" inputmode="numeric"></label>
    </div>
@@ -339,8 +339,7 @@ const svc=[
  ['<path d="M5 33V7M5 33h30M11 26l7-8 6 5 10-12"/>','Operations and profit optimization','Optimización de operaciones y ganancias','Weekly review of your profit per mile, deadhead and costs. We plan lanes and broker relationships that keep you loaded.','Revisión semanal de tu ganancia por milla, millas vacías y costos. Planeamos rutas y relaciones con brokers para que no te quedes parado.',0],
  ['<path d="M10 4h14l7 7v25H10zM24 4v7h7M15 20h11M15 26h11"/>','Paperwork and back office','Papeleo y oficina','Carrier packets, rate confirmations, BOLs, invoicing and factoring follow-up, so you can focus on driving.','Carrier packets, confirmaciones de tarifa, BOLs, facturación y seguimiento con factoring, para que te concentres en manejar.',0],
  ['<path d="M20 4l13 5v10c0 9-6 15-13 17C13 34 7 28 7 19V9z"/><path d="M14 20l4 4 8-8"/>','Fraud Shield','Escudo anti fraude','Every broker is checked before we book: authority, history and payment record. No double brokering surprises.','Verificamos a cada broker antes de reservar: autoridad, historial y pagos. Sin sorpresas de double brokering.',0],
- ['<rect x="6" y="9" width="28" height="22" rx="3"/><circle cx="15" cy="19" r="4"/><path d="M23 17h7M23 23h7M10 27h10"/>','TWIC and HazMat support','Apoyo con TWIC y HazMat','Step-by-step help to get your port access card and your H endorsement, so you can take higher-paying freight.','Ayuda paso a paso para tu tarjeta de acceso a puertos y tu endorsement H, para que tomes cargas mejor pagadas.',0],
- ['<path d="M4 30h24V14H4zM28 20h5l3 4v6h-8"/><circle cx="11" cy="32" r="3"/><circle cx="30" cy="32" r="3"/><path d="M9 9h12"/>','Cargo and sprinter vans','Cargo vans y sprinters','A dedicated program for van owners who want steady local and regional loads.','Un programa dedicado para dueños de vans que buscan cargas locales y regionales constantes.',0]
+ ['<rect x="6" y="9" width="28" height="22" rx="3"/><circle cx="15" cy="19" r="4"/><path d="M23 17h7M23 23h7M10 27h10"/>','TWIC and HazMat support','Apoyo con TWIC y HazMat','Step-by-step help to get your port access card and your H endorsement, so you can take higher-paying freight.','Ayuda paso a paso para tu tarjeta de acceso a puertos y tu endorsement H, para que tomes cargas mejor pagadas.',0]
 ];
 document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card${s[5]?' hi':''}">${icon(s[0])}<h3><span class="en">${s[1]}</span><span class="es">${s[2]}</span></h3><p><span class="en">${s[3]}</span><span class="es">${s[4]}</span></p></div>`).join('');
 document.querySelector('.card.hi svg').setAttribute('stroke','#62d2ff');
